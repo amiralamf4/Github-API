@@ -1,7 +1,7 @@
 import React, { useContext } from 'react'
 import  profilePic from "../assets/profile.jpg";
 import Searchbar from '../components/Searchbar';
-import { Api_Context } from '../context/apiContext';
+import { Api_Context } from '../context/Apicontext';
 
 
 const Home = () => {

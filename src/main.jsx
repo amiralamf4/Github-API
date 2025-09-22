@@ -3,17 +3,17 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx' 
 import { BrowserRouter } from 'react-router-dom'
-import ApiContext from './context/APIcontext.jsx'
+import APIcontext from './context/APIcontext.jsx'
 
 import { ToastContainer } from 'react-toastify/unstyled'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <ApiContext>
+    <APIcontext>
     <BrowserRouter>
     <App />
     <ToastContainer />
     </BrowserRouter>
-    </ApiContext>
+    </APIcontext>
   </StrictMode>,
 )

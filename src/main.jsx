@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx' 
 import { BrowserRouter } from 'react-router-dom'
-import APIcontext from './context/APIcontext.jsx'
+import APIcontext from './context/APIContext.jsx'
 
 import { ToastContainer } from 'react-toastify/unstyled'
 
